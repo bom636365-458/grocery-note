@@ -43,7 +43,7 @@ python3 tests/test_app.py
 
 ## 배포
 
-`bash push.sh` — `bom636365-458/grocery-price-note`의 `main`·`gh-pages`에 푸시하고 `https://bom636365-458.github.io/grocery-price-note/`의 HTTP 200·sha256 일치를 확인합니다. 저장소와 Pages(Branch `main`, `/ (root)`)가 먼저 켜져 있어야 합니다.
+`bash push.sh` — `bom636365-458/grocery-note`의 `main`·`gh-pages`에 푸시하고 `https://bom636365-458.github.io/grocery-note/`의 HTTP 200·sha256 일치를 확인합니다. Pages는 `gh-pages` / `(root)` 소스로 켜져 있습니다.
 
 ## 한계
 
